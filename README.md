@@ -1,4 +1,4 @@
-# Lucky Kirana
+#Apna  Kirana
 
 Single-shop grocery ordering and billing MVP built with React, Vite,
 TypeScript, Tailwind CSS, and Supabase.
